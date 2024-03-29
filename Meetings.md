@@ -9,3 +9,10 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Science Engineering Interface Working Group Charter
 * Q&A
 
+26 March 2024 Community Meeting
+* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
+* Galaxy Ecosystem Science with HWO - Prof. Erika Hamden, UofA
+* Description of Science Engineering Interface WG Interfaces
+* Opportunities for Community Involvement
+* Q&A
+
