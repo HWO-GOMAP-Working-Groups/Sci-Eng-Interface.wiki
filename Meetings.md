@@ -16,3 +16,9 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Opportunities for Community Involvement
 * Q&A
 
+[**29 April 2024 Community Meeting**](https://docs.google.com/presentation/d/1Z93FQgtTvQUWrtnagHtsdC4Y7ocGxU1F/edit?usp=share_link&ouid=103799678895122826941&rtpof=true&sd=true)
+* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
+* Advanced Al Mirrors with Passivated LiF Coatings - Manuel Quijada, GSFC
+* Observatory Configuration Files (YAML) - Breann Sitarski, GSFC
+* HWO Exposure Time Calculator Development Status - Jason Tumlinson, StSci
+* Q&A
