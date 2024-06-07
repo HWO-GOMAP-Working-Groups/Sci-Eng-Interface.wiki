@@ -22,3 +22,8 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Observatory Configuration Files (YAML) - Breann Sitarski, GSFC
 * HWO Exposure Time Calculator Development Status - Jason Tumlinson, StSci
 * Q&A
+
+**30 May 2024 Community Meeting**
+Characterizing Exoplanets with Habitable Worlds Observatory - Renyu Hu/JPL
+Status of the first HWO architecture study, EAC-1
+Plans for the June START/TAG face-to-face meeting
