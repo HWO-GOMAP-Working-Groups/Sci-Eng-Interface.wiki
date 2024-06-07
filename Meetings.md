@@ -24,6 +24,7 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Q&A
 
 [**30 May 2024 Community Meeting**](https://docs.google.com/presentation/d/1ZdoNVi5Yca37mWLCIdNTZIjp2pmgQonP/edit?usp=sharing&ouid=103799678895122826941&rtpof=true&sd=true)
+* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
 * Characterizing Exoplanets with Habitable Worlds Observatory - Renyu Hu/JPL
 * Status of the first HWO architecture study, EAC-1
 * Plans for the June START/TAG face-to-face meeting
