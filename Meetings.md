@@ -3,7 +3,7 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 ## 2024
 
 [**27 February 2024 Kickoff**](https://docs.google.com/presentation/d/18nYFBKvjooSMmBpDjNgej4AoX3yDusz1/edit?usp=sharing&ouid=103799678895122826941&rtpof=true&sd=true)
-* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
+* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) and Patrick Morrissey (JPL)
 * Summary of the GOMAP program, START and TAG teams
 * Summary of on-going Exploratory Analytic Cases (EAC) 1,2,3
 * Science Engineering Interface Working Group Charter
