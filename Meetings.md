@@ -17,14 +17,20 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Q&A
 
 [**29 April 2024 Community Meeting**](https://docs.google.com/presentation/d/1Z93FQgtTvQUWrtnagHtsdC4Y7ocGxU1F/edit?usp=share_link&ouid=103799678895122826941&rtpof=true&sd=true)
-* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
+* Introductions
 * Advanced Al Mirrors with Passivated LiF Coatings - Manuel Quijada, GSFC
 * Observatory Configuration Files (YAML) - Breann Sitarski, GSFC
 * HWO Exposure Time Calculator Development Status - Jason Tumlinson, StSci
 * Q&A
 
 [**30 May 2024 Community Meeting**](https://docs.google.com/presentation/d/1ZdoNVi5Yca37mWLCIdNTZIjp2pmgQonP/edit?usp=sharing&ouid=103799678895122826941&rtpof=true&sd=true)
-* Introductions by Science-Engineering Interface co-chairs Breann Sitarski (GSFC) annd Patrick Morrissey (JPL)
-* Characterizing Exoplanets with Habitable Worlds Observatory - Renyu Hu/JPL
+* Introductions
+* Characterizing Exoplanets with Habitable Worlds Observatory - Renyu Hu, JPL
 * Status of the first HWO architecture study, EAC-1
 * Plans for the June START/TAG face-to-face meeting
+
+[**25 June 2024 Community Meeting**](https://docs.google.com/presentation/d/1f2ZBhY5HRBMyjz9iPAV_aFoP4iW0lxlp/edit?usp=sharing&ouid=103799678895122826941&rtpof=true&sd=true)
+* Introductions
+* Development of Narrowband Coatings for Future UV Missions - Emily Farr, CU Boulder
+* Updates from the Baltimore Face-to-Face Meeting
+* Q&A
