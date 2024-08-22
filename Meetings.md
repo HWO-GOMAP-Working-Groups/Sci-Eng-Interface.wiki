@@ -43,6 +43,7 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 [**22 August 2024 Community Meeting**]()
 * Comparison of Superconducting Detector Technologies - Matt Shaw, JPL
 * Detector Performance Parameter Summary - Patrick Morrissey
+* [Detector Working Group Summary Cross-Posting](https://drive.google.com/file/d/1KhWN_q4z-FRIimHlULGvp8crH7tLVF9n/view?usp=share_link)
 * Q&A
 
 
