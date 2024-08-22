@@ -35,7 +35,7 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Updates from the Baltimore Face-to-Face Meeting
 * Q&A
 
-[**30 July 2024 Community Meeting**]()
+[**30 July 2024 Community Meeting**](https://drive.google.com/file/d/108saVtg8B7aOsK6YJt25mi8jRgL2Ag9P/view?usp=share_link)
 * Massive Stars in Extremely Metal Poor Environments with HWO - Peter Senchyna, Carnegie Observatories
 * APAC HWO Updates and HWO Project Office
 * Q&A
