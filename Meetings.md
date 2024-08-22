@@ -34,3 +34,15 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * Development of Narrowband Coatings for Future UV Missions - Emily Farr, CU Boulder
 * Updates from the Baltimore Face-to-Face Meeting
 * Q&A
+
+[**30 July 2024 Community Meeting**]()
+* Massive Stars in Extremely Metal Poor Environments with HWO - Peter Senchyna, Carnegie Observatories
+* APAC HWO Updates and HWO Project Office
+* Q&A
+
+[**22 August 2024 Community Meeting**]()
+* Comparison of Superconducting Detector Technologies - Matt Shaw, JPL
+* Detector Performance Parameter Summary - Patrick Morrissey
+* Q&A
+
+
