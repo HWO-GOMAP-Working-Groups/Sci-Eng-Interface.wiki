@@ -40,7 +40,7 @@ Record of meeting agendas and notes for the Science-Engineering Interface WG.
 * APAC HWO Updates and HWO Project Office
 * Q&A
 
-[**22 August 2024 Community Meeting**]()
+[**22 August 2024 Community Meeting**](https://docs.google.com/presentation/d/1tOk3Li7pzVSSE_IXPtPgGAtQpoShUElC/edit?usp=share_link&ouid=103799678895122826941&rtpof=true&sd=true)
 * Comparison of Superconducting Detector Technologies - Matt Shaw, JPL
 * Detector Performance Parameter Summary - Patrick Morrissey
 * [Detector Working Group Summary Cross-Posting](https://drive.google.com/file/d/1KhWN_q4z-FRIimHlULGvp8crH7tLVF9n/view?usp=share_link)
